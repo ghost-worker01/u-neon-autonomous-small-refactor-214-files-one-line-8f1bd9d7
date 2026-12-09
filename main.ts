@@ -11,6 +11,11 @@
 // owner. Premise is NOT the saturated "renamed one variable / moral
 // support" trope that fills this field; the joke is the tool that caused
 // the mess getting promoted over the humans who merged it.
+// Delivery note: the line is written in flat lowercase commit voice with
+// semicolons joining the three clauses and no joke punctuation at all:
+// the smaller the trigger (one blank line) and the flatter the delivery,
+// the larger the 11,203-line escalation reads, because it lands as a real
+// commit log instead of a punchline.
 import { chmodSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
